@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Islam Hamidi — Senior Graphic Designer & AI Creative</title>
+  <meta name="description" content="Senior Graphic Designer & Creative AI Designer based in Riyadh, Saudi Arabia. Specializing in branding, event experiences, and AI-powered design solutions." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== CURSOR ===== -->
+<div id="cursor"></div>
+<div id="cursor-dot"></div>
+
+<!-- ===== LOADER ===== -->
+<div id="loader">
+  <div class="loader-inner">
+    <img src="assets/my logo .png" alt="Islam Hamidi Logo" class="loader-logo-img" />
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+</div>
+
+<!-- ===== NAVBAR ===== -->
+<nav id="navbar">
+  <a href="#home" class="logo-link">
+    <img src="assets/my logo .png" alt="Islam Hamidi" class="nav-logo" />
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home"      class="t" data-en="Home"     data-ar="الرئيسية">Home</a></li>
+    <li><a href="#about"     class="t" data-en="About"    data-ar="من أنا">About</a></li>
+    <li><a href="#services"  class="t" data-en="Services" data-ar="خدماتي">Services</a></li>
+    <li><a href="#portfolio" class="t" data-en="Work"     data-ar="أعمالي">Work</a></li>
+    <li><a href="#clients"   class="t" data-en="Clients"  data-ar="العملاء">Clients</a></li>
+    <li><a href="#contact"   class="t" data-en="Contact"  data-ar="تواصل">Contact</a></li>
+  </ul>
+  <div class="nav-actions">
+    <button id="theme-toggle" aria-label="Toggle theme" title="Toggle theme">
+      <svg id="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+      <svg id="icon-sun"  width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="display:none"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+    </button>
+    <button id="lang-toggle" class="lang-btn" aria-label="Switch Language">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      <span id="lang-text">AR</span>
+    </button>
+    <button id="menu-btn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile Menu -->
+<div id="mobile-overlay"></div>
+<div id="mobile-menu">
+  <button id="mobile-close">✕</button>
+  <ul>
+    <li><a href="#home"      class="t" data-en="Home"     data-ar="الرئيسية">Home</a></li>
+    <li><a href="#about"     class="t" data-en="About"    data-ar="من أنا">About</a></li>
+    <li><a href="#services"  class="t" data-en="Services" data-ar="خدماتي">Services</a></li>
+    <li><a href="#portfolio" class="t" data-en="Work"     data-ar="أعمالي">Work</a></li>
+    <li><a href="#clients"   class="t" data-en="Clients"  data-ar="العملاء">Clients</a></li>
+    <li><a href="#contact"   class="t" data-en="Contact"  data-ar="تواصل">Contact</a></li>
+  </ul>
+</div>
+
+<!-- ===== HERO ===== -->
+<section id="home" class="hero">
+  <div class="hero-bg">
+    <div class="bg-orb orb1"></div>
+    <div class="bg-orb orb2"></div>
+    <div class="bg-orb orb3"></div>
+    <div class="grid-dots"></div>
+  </div>
+  <div class="geo-wrap" aria-hidden="true">
+    <div class="geo g1"></div><div class="geo g2"></div>
+    <div class="geo g3"></div><div class="geo g4"></div>
+    <div class="geo g5"></div><div class="geo g6"></div>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-tag">
+      <span class="t" data-en="Senior Graphic Designer · Creative AI Designer" data-ar="مصمم جرافيك أول · مصمم إبداعي بالذكاء الاصطناعي">Senior Graphic Designer · Creative AI Designer</span>
+    </div>
+    <h1>
+      <span class="h1-sub t" data-en="Hi, I'm" data-ar="أهلاً، أنا">Hi, I'm</span>
+      <span class="h1-name">Islam Hamidi</span>
+    </h1>
+    <div class="hero-role">
+      <span id="typed"></span>
+    </div>
+    <p class="hero-desc t"
+       data-en="Riyadh-based designer bridging traditional creativity with AI innovation — crafting visual identities, event experiences, and smart design systems that leave lasting impressions."
+       data-ar="مصمم مقيم في الرياض يجمع بين الإبداع التقليدي وابتكار الذكاء الاصطناعي — أبني هويات بصرية وتجارب فعاليات وأنظمة تصميم ذكية تترك انطباعاً لا يُنسى.">
+      Riyadh-based designer bridging traditional creativity with AI innovation — crafting visual identities, event experiences, and smart design systems that leave lasting impressions.
+    </p>
+    <div class="hero-actions">
+      <a href="assets/Portfolio Islam Hamidi.pdf" target="_blank" class="btn btn-primary magnetic">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span class="t" data-en="View Portfolio" data-ar="عرض ملف الأعمال">View Portfolio</span>
+      </a>
+      <a href="#contact" class="btn btn-outline magnetic">
+        <span class="t" data-en="Let's Connect" data-ar="تواصل معي">Let's Connect</span>
+      </a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num-wrap"><span class="stat-num" data-target="300">0</span><span class="stat-plus">+</span></div>
+        <p class="t" data-en="Projects" data-ar="مشروع">Projects</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <div class="stat-num-wrap"><span class="stat-num" data-target="50">0</span><span class="stat-plus">+</span></div>
+        <p class="t" data-en="Clients" data-ar="عميل">Clients</p>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <div class="stat-num-wrap"><span class="stat-num" data-target="5">0</span><span class="stat-plus">+</span></div>
+        <p class="t" data-en="Years Exp." data-ar="سنوات خبرة">Years Exp.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="profile-wrap">
+      <div class="profile-ring ring-outer"></div>
+      <div class="profile-ring ring-inner"></div>
+      <div class="profile-img-wrap">
+        <img src="assets/profile.jpg.png" alt="Islam Hamidi" class="profile-img" />
+      </div>
+      <div class="profile-badge pb1">
+        <span class="pb-icon">🎨</span>
+        <span class="t" data-en="Graphic Design" data-ar="تصميم جرافيك">Graphic Design</span>
+      </div>
+      <div class="profile-badge pb2">
+        <span class="pb-icon">🤖</span>
+        <span>AI Creative</span>
+      </div>
+      <div class="profile-badge pb3">
+        <span class="pb-icon">✦</span>
+        <span>Branding</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <div class="scroll-line"></div>
+    <span class="t" data-en="Scroll" data-ar="مرر">Scroll</span>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section id="about" class="about reveal">
+  <div class="section-tag t" data-en="WHO I AM" data-ar="من أنا">WHO I AM</div>
+  <div class="about-grid">
+    <div class="about-img-col">
+      <div class="about-img-frame">
+        <img src="assets/about.jpg.png" alt="Islam Hamidi" />
+        <div class="img-accent-line"></div>
+        <div class="img-accent-dot d1"></div>
+        <div class="img-accent-dot d2"></div>
+      </div>
+      <div class="exp-card">
+        <span class="exp-num">5<span>+</span></span>
+        <span class="t" data-en="Years of Experience" data-ar="سنوات خبرة">Years of Experience</span>
+      </div>
+    </div>
+    <div class="about-text-col">
+      <h2 class="t" data-en="Senior Graphic Designer &amp; Creative AI Designer" data-ar="مصمم جرافيك أول ومصمم إبداعي بالذكاء الاصطناعي">Senior Graphic Designer &amp; Creative AI Designer</h2>
+      <p class="t"
+         data-en="I am a Senior Graphic Designer based in Riyadh, Saudi Arabia, specializing in branding, event experiences, visual communication, and AI-powered design solutions."
+         data-ar="أنا مصمم جرافيك أول مقيم في الرياض، المملكة العربية السعودية، متخصص في الهوية البصرية وتجارب الفعاليات والتواصل المرئي وحلول التصميم بالذكاء الاصطناعي.">
+        I am a Senior Graphic Designer based in Riyadh, Saudi Arabia, specializing in branding, event experiences, visual communication, and AI-powered design solutions.
+      </p>
+      <p class="t"
+         data-en="Over the years, I evolved from a graphic designer into a creative professional capable of leading projects from concept to final execution — corporate campaigns, event branding, exhibition design, visual identities, presentations, and marketing materials."
+         data-ar="على مر السنين، تطورت من مصمم جرافيك إلى محترف إبداعي قادر على قيادة المشاريع من الفكرة حتى التنفيذ النهائي — حملات مؤسسية، برندينج فعاليات، تصميم معارض، هويات بصرية، ومواد تسويقية.">
+        Over the years, I evolved from a graphic designer into a creative professional capable of leading projects from concept to final execution — corporate campaigns, event branding, exhibition design, visual identities, presentations, and marketing materials.
+      </p>
+      <p class="t"
+         data-en="I leverage AI tools to accelerate ideation, content generation, image creation, and workflow automation — enabling faster delivery without compromising creativity or quality."
+         data-ar="أستخدم أدوات الذكاء الاصطناعي لتسريع الأفكار وإنتاج المحتوى وإنشاء الصور وأتمتة العمل — تسليم أسرع دون المساس بالإبداع أو الجودة.">
+        I leverage AI tools to accelerate ideation, content generation, image creation, and workflow automation — enabling faster delivery without compromising creativity or quality.
+      </p>
+      <div class="about-meta">
+        <a href="mailto:islamalhmidi@gmail.com" class="meta-item">
+          <span class="meta-icon">✉</span><span>islamalhmidi@gmail.com</span>
+        </a>
+        <div class="meta-item">
+          <span class="meta-icon">📱</span><span>+966 559 386 579</span>
+        </div>
+        <div class="meta-item">
+          <span class="meta-icon">📍</span>
+          <span class="t" data-en="Riyadh, Saudi Arabia" data-ar="الرياض، المملكة العربية السعودية">Riyadh, Saudi Arabia</span>
+        </div>
+      </div>
+      <a href="assets/Portfolio Islam Hamidi.pdf" target="_blank" class="btn btn-primary magnetic">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+        <span class="t" data-en="View Full Portfolio" data-ar="عرض ملف الأعمال كاملاً">View Full Portfolio</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section id="services" class="services reveal">
+  <div class="section-tag t" data-en="WHAT I DO" data-ar="ما أقدمه">WHAT I DO</div>
+  <div class="section-header">
+    <h2 class="t" data-en="My Services" data-ar="خدماتي">My Services</h2>
+    <p class="t" data-en="End-to-end creative solutions combining design expertise with AI power" data-ar="حلول إبداعية متكاملة تجمع الخبرة التصميمية مع قوة الذكاء الاصطناعي">End-to-end creative solutions combining design expertise with AI power</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card tilt-card">
+      <div class="sc-number">01</div>
+      <div class="sc-icon-wrap"><div class="sc-icon">
+        <svg viewBox="0 0 64 64" fill="none"><rect x="8" y="8" width="48" height="48" rx="12" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="32" r="12" stroke="currentColor" stroke-width="2"/><path d="M32 8v8M32 48v8M8 32h8M48 32h8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="32" cy="32" r="4" fill="currentColor"/></svg>
+      </div></div>
+      <h4 class="t" data-en="Brand Identity &amp; Visual Systems" data-ar="الهوية البصرية وأنظمة العلامة">Brand Identity &amp; Visual Systems</h4>
+      <p class="t" data-en="Comprehensive visual identities — logos, color palettes, typography, and complete brand guidelines." data-ar="هويات بصرية شاملة — شعارات وألوان وخطوط وأدلة علامة تجارية كاملة.">Comprehensive visual identities — logos, color palettes, typography, and complete brand guidelines.</p>
+      <div class="sc-arrow">→</div>
+    </div>
+    <div class="service-card tilt-card">
+      <div class="sc-number">02</div>
+      <div class="sc-icon-wrap"><div class="sc-icon">
+        <svg viewBox="0 0 64 64" fill="none"><path d="M8 32C8 18.7 18.7 8 32 8s24 10.7 24 24-10.7 24-24 24S8 45.3 8 32z" stroke="currentColor" stroke-width="2"/><path d="M20 32h24M32 20l12 12-12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="44" cy="20" r="4" fill="currentColor" opacity=".6"/><circle cx="20" cy="44" r="3" fill="currentColor" opacity=".4"/></svg>
+      </div></div>
+      <h4 class="t" data-en="AI-Powered Design Solutions" data-ar="حلول التصميم بالذكاء الاصطناعي">AI-Powered Design Solutions</h4>
+      <p class="t" data-en="Harnessing AI tools for concept generation, image creation, and rapid prototyping — exceptional results at unprecedented speed." data-ar="توظيف أدوات الذكاء الاصطناعي لتوليد الأفكار وإنشاء الصور والنمذجة السريعة.">Harnessing AI tools for concept generation, image creation, and rapid prototyping — exceptional results at unprecedented speed.</p>
+      <div class="sc-arrow">→</div>
+    </div>
+    <div class="service-card tilt-card">
+      <div class="sc-number">03</div>
+      <div class="sc-icon-wrap"><div class="sc-icon">
+        <svg viewBox="0 0 64 64" fill="none"><rect x="4" y="16" width="56" height="36" rx="4" stroke="currentColor" stroke-width="2"/><path d="M22 12h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M14 28h36M14 36h20" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="46" cy="40" r="6" fill="currentColor" opacity=".2" stroke="currentColor" stroke-width="1.5"/><path d="M44 40l1.5 1.5L48 38" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </div></div>
+      <h4 class="t" data-en="Event &amp; Exhibition Branding" data-ar="برندينج الفعاليات والمعارض">Event &amp; Exhibition Branding</h4>
+      <p class="t" data-en="Full-scale visual experiences for conferences and exhibitions — stage design, signage, printed materials, and digital assets." data-ar="تجارب بصرية متكاملة للمؤتمرات والمعارض — تصميم منصات وإشارات ومطبوعات وأصول رقمية.">Full-scale visual experiences for conferences and exhibitions — stage design, signage, printed materials, and digital assets.</p>
+      <div class="sc-arrow">→</div>
+    </div>
+    <div class="service-card tilt-card">
+      <div class="sc-number">04</div>
+      <div class="sc-icon-wrap"><div class="sc-icon">
+        <svg viewBox="0 0 64 64" fill="none"><rect x="6" y="10" width="52" height="34" rx="4" stroke="currentColor" stroke-width="2"/><path d="M24 44v6M40 44v6M18 50h28" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M16 20h10M16 28h18M38 20h10M38 28h6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </div></div>
+      <h4 class="t" data-en="Presentations &amp; Corporate Decks" data-ar="العروض التقديمية والتقارير">Presentations &amp; Corporate Decks</h4>
+      <p class="t" data-en="Visually compelling presentations and reports that influence stakeholders and close deals." data-ar="عروض تقديمية وتقارير مرئية مؤثرة تُقنع أصحاب القرار وتُغلق الصفقات.">Visually compelling presentations and reports that influence stakeholders and close deals.</p>
+      <div class="sc-arrow">→</div>
+    </div>
+    <div class="service-card tilt-card">
+      <div class="sc-number">05</div>
+      <div class="sc-icon-wrap"><div class="sc-icon">
+        <svg viewBox="0 0 64 64" fill="none"><rect x="18" y="8" width="28" height="48" rx="6" stroke="currentColor" stroke-width="2"/><circle cx="32" cy="50" r="2" fill="currentColor"/><path d="M24 18h16M24 26h12M24 34h8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+      </div></div>
+      <h4 class="t" data-en="Digital Marketing Materials" data-ar="المواد التسويقية الرقمية">Digital Marketing Materials</h4>
+      <p class="t" data-en="Social media campaigns, digital ads, and marketing content designed to amplify your brand's voice." data-ar="حملات وسائل التواصل والإعلانات الرقمية ومحتوى تسويقي يضخّم صوت علامتك.">Social media campaigns, digital ads, and marketing content designed to amplify your brand's voice.</p>
+      <div class="sc-arrow">→</div>
+    </div>
+    <div class="service-card tilt-card">
+      <div class="sc-number">06</div>
+      <div class="sc-icon-wrap"><div class="sc-icon">
+        <svg viewBox="0 0 64 64" fill="none"><rect x="6" y="6" width="24" height="24" rx="4" stroke="currentColor" stroke-width="2"/><rect x="34" y="6" width="24" height="24" rx="4" stroke="currentColor" stroke-width="2"/><rect x="6" y="34" width="24" height="24" rx="4" stroke="currentColor" stroke-width="2"/><rect x="34" y="34" width="24" height="24" rx="4" stroke="currentColor" stroke-width="2"/><circle cx="18" cy="18" r="4" fill="currentColor" opacity=".4"/><circle cx="46" cy="46" r="4" fill="currentColor" opacity=".4"/></svg>
+      </div></div>
+      <h4 class="t" data-en="Environmental &amp; Wayfinding Design" data-ar="التصميم البيئي والإشارات">Environmental &amp; Wayfinding Design</h4>
+      <p class="t" data-en="Signage systems, environmental graphics, and wayfinding solutions for buildings and institutions." data-ar="أنظمة إشارات وجرافيك بيئي وحلول توجيه للمباني والمجمعات والمؤسسات.">Signage systems, environmental graphics, and wayfinding solutions for buildings and institutions.</p>
+      <div class="sc-arrow">→</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PORTFOLIO ===== -->
+<section id="portfolio" class="portfolio reveal">
+  <div class="section-tag t" data-en="SELECTED WORK" data-ar="من أعمالي">SELECTED WORK</div>
+  <div class="section-header">
+    <h2 class="t" data-en="My Work" data-ar="أعمالي">My Work</h2>
+    <p class="t" data-en="300+ projects across branding, events, AI design, and more" data-ar="أكثر من 300 مشروع في البراندينج والفعاليات والتصميم بالذكاء الاصطناعي والمزيد">300+ projects across branding, events, AI design, and more</p>
+  </div>
+  <div class="portfolio-filters">
+    <button class="filter-btn active" data-filter="all"><span class="t" data-en="All" data-ar="الكل">All</span></button>
+    <button class="filter-btn" data-filter="branding"><span class="t" data-en="Branding" data-ar="هوية بصرية">Branding</span></button>
+    <button class="filter-btn" data-filter="events"><span class="t" data-en="Events" data-ar="فعاليات">Events</span></button>
+    <button class="filter-btn" data-filter="digital"><span class="t" data-en="Digital" data-ar="رقمي">Digital</span></button>
+    <button class="filter-btn" data-filter="ai">AI Design</button>
+  </div>
+  <div class="portfolio-grid" id="portfolio-grid">
+    <div class="p-card p-card-lg" data-cat="branding">
+      <div class="p-card-bg pc-bg1"></div>
+      <div class="p-card-content">
+        <span class="p-cat t" data-en="Brand Identity" data-ar="هوية بصرية">Brand Identity</span>
+        <h4 class="t" data-en="Corporate Branding System" data-ar="نظام هوية مؤسسية">Corporate Branding System</h4>
+        <p class="t" data-en="Full identity from logo to guidelines" data-ar="هوية كاملة من الشعار إلى الأدلة">Full identity from logo to guidelines</p>
+      </div>
+    </div>
+    <div class="p-card" data-cat="events">
+      <div class="p-card-bg pc-bg2"></div>
+      <div class="p-card-content">
+        <span class="p-cat t" data-en="Events" data-ar="فعاليات">Events</span>
+        <h4 class="t" data-en="Conference &amp; Exhibition Design" data-ar="تصميم مؤتمرات ومعارض">Conference &amp; Exhibition Design</h4>
+      </div>
+    </div>
+    <div class="p-card" data-cat="ai">
+      <div class="p-card-bg pc-bg3"></div>
+      <div class="p-card-content">
+        <span class="p-cat">AI Design</span>
+        <h4 class="t" data-en="AI-Generated Campaigns" data-ar="حملات بالذكاء الاصطناعي">AI-Generated Campaigns</h4>
+      </div>
+    </div>
+    <div class="p-card" data-cat="digital">
+      <div class="p-card-bg pc-bg4"></div>
+      <div class="p-card-content">
+        <span class="p-cat t" data-en="Digital" data-ar="رقمي">Digital</span>
+        <h4 class="t" data-en="Social Media &amp; Marketing" data-ar="وسائل التواصل والتسويق">Social Media &amp; Marketing</h4>
+      </div>
+    </div>
+    <div class="p-card" data-cat="branding">
+      <div class="p-card-bg pc-bg5"></div>
+      <div class="p-card-content">
+        <span class="p-cat t" data-en="Branding" data-ar="براندينج">Branding</span>
+        <h4 class="t" data-en="Visual Identity — Govt. Entities" data-ar="هوية بصرية — جهات حكومية">Visual Identity — Govt. Entities</h4>
+      </div>
+    </div>
+    <div class="p-card p-card-lg" data-cat="events">
+      <div class="p-card-bg pc-bg6"></div>
+      <div class="p-card-content">
+        <span class="p-cat t" data-en="Event Branding" data-ar="برندينج فعاليات">Event Branding</span>
+        <h4 class="t" data-en="National Day &amp; Seasonal Campaigns" data-ar="اليوم الوطني والحملات الموسمية">National Day &amp; Seasonal Campaigns</h4>
+        <p class="t" data-en="Large-scale patriotic campaign design" data-ar="تصاميم حملات وطنية على نطاق واسع">Large-scale patriotic campaign design</p>
+      </div>
+    </div>
+  </div>
+  <div class="portfolio-cta">
+    <p class="t" data-en="Want to see the full portfolio?" data-ar="تريد رؤية ملف الأعمال كاملاً؟">Want to see the full portfolio?</p>
+    <a href="assets/Portfolio Islam Hamidi.pdf" target="_blank" class="btn btn-primary magnetic">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+      <span class="t" data-en="Download Portfolio PDF" data-ar="تحميل ملف الأعمال PDF">Download Portfolio PDF</span>
+    </a>
+  </div>
+</section>
+
+<!-- ===== CLIENTS ===== -->
+<section id="clients" class="clients reveal">
+  <div class="section-tag t" data-en="TRUSTED BY" data-ar="ثقة متبادلة">TRUSTED BY</div>
+  <div class="section-header">
+    <h2 class="t" data-en="Organizations I've Worked With" data-ar="جهات عملت معها">Organizations I've Worked With</h2>
+    <p class="t" data-en="Proud to have collaborated with leading government and private sector organizations in Saudi Arabia" data-ar="فخور بالتعاون مع جهات حكومية وشركات خاصة رائدة في المملكة العربية السعودية">Proud to have collaborated with leading government and private sector organizations in Saudi Arabia</p>
+  </div>
+  <div class="logos-track-wrapper">
+    <div class="logos-fade logos-fade-left"></div>
+    <div class="logos-track" id="logos-track"></div>
+    <div class="logos-fade logos-fade-right"></div>
+  </div>
+</section>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section id="testimonials" class="testimonials reveal">
+  <div class="section-tag t" data-en="KIND WORDS" data-ar="كلمات من العملاء">KIND WORDS</div>
+  <div class="section-header">
+    <h2 class="t" data-en="Client Testimonials" data-ar="آراء العملاء">Client Testimonials</h2>
+  </div>
+  <div class="tc-bento">
+    <div class="tc-card tc-featured">
+      <div class="tc-quote-mark">"</div>
+      <p class="tc-text t"
+         data-en="Islam delivered a complete brand identity for our company with remarkable professionalism. Deep understanding of our brand and multiple creative options made selection enjoyable. Results exceeded all expectations."
+         data-ar="Islam أنجز هوية بصرية كاملة لشركتنا باحترافية رائعة. الفهم العميق للعلامة التجارية وتقديم خيارات متعددة جعل عملية الاختيار ممتعة. النتائج فاقت التوقعات.">
+        Islam delivered a complete brand identity for our company with remarkable professionalism. Deep understanding of our brand and multiple creative options made selection enjoyable. Results exceeded all expectations.
+      </p>
+      <div class="tc-stars">★★★★★</div>
+      <div class="tc-author">
+        <div class="tc-avatar">م.أ</div>
+        <div>
+          <strong class="t" data-en="Ahmed Al-Shammari" data-ar="م. أحمد الشمري">Ahmed Al-Shammari</strong>
+          <span class="t" data-en="CEO — Private Company, Riyadh" data-ar="مدير تنفيذي — شركة خاصة، الرياض">CEO — Private Company, Riyadh</span>
+        </div>
+      </div>
+    </div>
+    <div class="tc-card">
+      <div class="tc-quote-mark">"</div>
+      <p class="tc-text t"
+         data-en="Commissioned for complete branding for our Riyadh Season exhibition. Delivered in record time with outstanding quality. The AI integration brought a unique creative edge."
+         data-ar="طلبنا برندينج كاملاً لمعرضنا في موسم الرياض وكان الإنجاز في وقت قياسي بجودة عالية. استخدام الذكاء الاصطناعي أعطى لمسة إبداعية مختلفة.">
+        Commissioned for complete branding for our Riyadh Season exhibition. Delivered in record time with outstanding quality. The AI integration brought a unique creative edge.
+      </p>
+      <div class="tc-stars">★★★★★</div>
+      <div class="tc-author">
+        <div class="tc-avatar">س.م</div>
+        <div>
+          <strong class="t" data-en="Sara Al-Mutairi" data-ar="سارة المطيري">Sara Al-Mutairi</strong>
+          <span class="t" data-en="Marketing Director — Government Entity" data-ar="مديرة تسويق — جهة حكومية">Marketing Director — Government Entity</span>
+        </div>
+      </div>
+    </div>
+    <div class="tc-card">
+      <div class="tc-quote-mark">"</div>
+      <p class="tc-text t"
+         data-en="One of the best designers I've worked with. Exceptional visual taste and deep brand understanding. His presentations directly helped close major deals."
+         data-ar="من أفضل المصممين الذين تعاملت معهم. حس بصري راقٍ وفهم عميق. العروض التقديمية ساهمت مباشرة في إتمام صفقات مهمة.">
+        One of the best designers I've worked with. Exceptional visual taste and deep brand understanding. His presentations directly helped close major deals.
+      </p>
+      <div class="tc-stars">★★★★★</div>
+      <div class="tc-author">
+        <div class="tc-avatar">خ.ع</div>
+        <div>
+          <strong class="t" data-en="Khalid Al-Otaibi" data-ar="خالد العتيبي">Khalid Al-Otaibi</strong>
+          <span class="t" data-en="Entrepreneur — Tech Startup" data-ar="رائد أعمال — شركة ناشئة">Entrepreneur — Tech Startup</span>
+        </div>
+      </div>
+    </div>
+    <div class="tc-card">
+      <div class="tc-quote-mark">"</div>
+      <p class="tc-text t"
+         data-en="The event design for our annual conference was exceptional. Complete visual consistency across all touchpoints gave the event a strong, cohesive identity."
+         data-ar="تصاميم المؤتمر السنوي كانت استثنائية. الاتساق البصري الكامل بين جميع عناصر الفعالية أعطاها هوية قوية ومتماسكة.">
+        The event design for our annual conference was exceptional. Complete visual consistency across all touchpoints gave the event a strong, cohesive identity.
+      </p>
+      <div class="tc-stars">★★★★★</div>
+      <div class="tc-author">
+        <div class="tc-avatar">ن.ق</div>
+        <div>
+          <strong class="t" data-en="Noura Al-Qahtani" data-ar="نورة القحطاني">Noura Al-Qahtani</strong>
+          <span class="t" data-en="Events Coordinator — Cultural Institution" data-ar="منسقة فعاليات — مؤسسة ثقافية">Events Coordinator — Cultural Institution</span>
+        </div>
+      </div>
+    </div>
+    <div class="tc-card">
+      <div class="tc-quote-mark">"</div>
+      <p class="tc-text t"
+         data-en="Exceptional professionalism and fast turnaround. The digital marketing campaign Islam designed for us delivered measurable increase in brand engagement."
+         data-ar="احترافية استثنائية وسرعة في التنفيذ. الحملة التسويقية الرقمية أعطت نتائج ملموسة في زيادة التفاعل والوعي بالعلامة التجارية.">
+        Exceptional professionalism and fast turnaround. The digital marketing campaign Islam designed for us delivered measurable increase in brand engagement.
+      </p>
+      <div class="tc-stars">★★★★★</div>
+      <div class="tc-author">
+        <div class="tc-avatar">ف.ح</div>
+        <div>
+          <strong class="t" data-en="Faisal Al-Harbi" data-ar="فيصل الحربي">Faisal Al-Harbi</strong>
+          <span class="t" data-en="Creative Director — Advertising Agency" data-ar="مدير إبداعي — وكالة إعلانية">Creative Director — Advertising Agency</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section id="contact" class="contact reveal">
+  <div class="section-tag t" data-en="LET'S TALK" data-ar="لنتحدث">LET'S TALK</div>
+  <div class="contact-grid">
+    <div class="contact-left">
+      <h2 class="t" data-en="Have a Project in Mind?" data-ar="لديك مشروع في ذهنك؟">Have a Project in Mind?</h2>
+      <p class="t" data-en="Let's discuss it. Send me a message and I'll get back to you as soon as possible." data-ar="دعنا نناقشه. أرسل لي رسالة وسأرد عليك في أقرب وقت.">Let's discuss it. Send me a message and I'll get back to you as soon as possible.</p>
+      <div class="contact-cards">
+        <a href="mailto:islamalhmidi@gmail.com" class="contact-card">
+          <div class="cc-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+          </div>
+          <div>
+            <strong class="t" data-en="Email" data-ar="البريد الإلكتروني">Email</strong>
+            <span>islamalhmidi@gmail.com</span>
+          </div>
+          <svg class="cc-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="https://wa.me/+966559386579" target="_blank" class="contact-card">
+          <div class="cc-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/></svg>
+          </div>
+          <div><strong>WhatsApp</strong><span>+966 559 386 579</span></div>
+          <svg class="cc-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+      <!-- Social Media -->
+      <div class="contact-socials">
+        <p class="socials-label t" data-en="Follow my work" data-ar="تابع أعمالي">Follow my work</p>
+        <div class="social-icons">
+          <a href="https://www.instagram.com/is2.art" target="_blank" aria-label="Instagram" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+          </a>
+          <a href="https://www.facebook.com/share/1J6WTLpA1x/" target="_blank" aria-label="Facebook" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="https://www.tiktok.com/@is2.art" target="_blank" aria-label="TikTok" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.77 0 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0 0 12.68 6.34 6.34 0 0 0 6.34-6.34V8.82a8.13 8.13 0 0 0 4.77 1.52V6.9a4.85 4.85 0 0 1-1.01-.21z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/islamhamidi" target="_blank" aria-label="LinkedIn" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://x.com/is2_art" target="_blank" aria-label="X (Twitter)" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          </a>
+          <a href="https://snapchat.com/t/rCR6V2eZ" target="_blank" aria-label="Snapchat" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12.206 1c-2.114 0-4.217.978-5.489 2.694C5.989 5.008 5.7 6.453 5.784 7.74l-.007.004c-.243.042-.49.064-.742.064-.456 0-.893-.09-1.293-.25-.11-.044-.218-.065-.316-.065-.22 0-.393.1-.48.262-.093.173-.073.384.053.558.309.424.907.826 1.757 1.191.048.02.098.04.15.058-.14.323-.33.616-.558.868-.474.524-1.025.9-1.62 1.117-.218.08-.348.218-.348.379 0 .254.29.491.797.639.11.032.226.063.347.09.14.033.277.07.403.118.317.12.506.284.506.448 0 .065-.022.125-.065.18-.24.308-.547.5-.976.608-.21.053-.315.158-.315.314 0 .19.175.375.525.554.994.507 2.218.784 3.477.784.197 0 .389-.008.574-.024.435.348.955.528 1.495.528.375 0 .75-.09 1.094-.267.34.177.714.267 1.089.267.54 0 1.06-.18 1.495-.528.185.016.377.024.574.024 1.258 0 2.482-.277 3.477-.784.35-.179.525-.364.525-.554 0-.156-.105-.261-.315-.314-.43-.108-.736-.3-.976-.608-.043-.055-.065-.115-.065-.18 0-.164.189-.328.506-.448.126-.048.263-.085.403-.118.121-.027.237-.058.347-.09.508-.148.797-.385.797-.639 0-.161-.13-.3-.348-.379-.595-.217-1.146-.593-1.62-1.117-.228-.252-.418-.545-.558-.868.052-.018.102-.038.15-.058.85-.365 1.448-.767 1.757-1.191.126-.174.146-.385.053-.558-.087-.162-.26-.262-.48-.262-.098 0-.206.021-.316.065-.4.16-.837.25-1.293.25-.252 0-.499-.022-.742-.064l-.007-.004c.084-1.287-.205-2.732-.933-3.046C16.423 1.978 14.32 1 12.206 1z"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <form class="contact-form" id="contact-form">
+      <div class="form-group-row">
+        <div class="form-group">
+          <label class="t" data-en="Full Name" data-ar="الاسم الكامل">Full Name</label>
+          <input type="text" id="cf-name" data-en-placeholder="Your full name" data-ar-placeholder="اسمك الكامل" placeholder="Your full name" required />
+        </div>
+        <div class="form-group">
+          <label class="t" data-en="Email" data-ar="البريد الإلكتروني">Email</label>
+          <input type="email" id="cf-email" data-en-placeholder="your@email.com" data-ar-placeholder="بريدك الإلكتروني" placeholder="your@email.com" required />
+        </div>
+      </div>
+      <div class="form-group">
+        <label class="t" data-en="Subject" data-ar="الموضوع">Subject</label>
+        <input type="text" id="cf-subject" data-en-placeholder="What's this about?" data-ar-placeholder="موضوع الرسالة" placeholder="What's this about?" required />
+      </div>
+      <div class="form-group">
+        <label class="t" data-en="Message" data-ar="الرسالة">Message</label>
+        <textarea rows="5" id="cf-message" data-en-placeholder="Tell me about your project..." data-ar-placeholder="أخبرني عن مشروعك..." placeholder="Tell me about your project..." required></textarea>
+      </div>
+      <div class="form-send-options">
+        <button type="button" id="send-wa" class="btn btn-primary magnetic">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/></svg>
+          <span class="t" data-en="Send via WhatsApp" data-ar="إرسال عبر واتساب">Send via WhatsApp</span>
+        </button>
+        <button type="button" id="send-email" class="btn btn-outline magnetic">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 7L2 7"/></svg>
+          <span class="t" data-en="Send via Email" data-ar="إرسال بالبريد الإلكتروني">Send via Email</span>
+        </button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer id="footer">
+  <div class="footer-inner">
+    <div class="footer-col footer-brand">
+      <a href="#home" class="footer-logo-link">
+        <img src="assets/my logo .png" alt="Islam Hamidi" class="footer-logo" />
+      </a>
+      <p class="t" data-en="Turning ideas into extraordinary visual experiences." data-ar="أحوّل الأفكار إلى تجارب بصرية استثنائية.">Turning ideas into extraordinary visual experiences.</p>
+      <div class="footer-socials">
+        <a href="https://www.instagram.com/is2.art" target="_blank" aria-label="Instagram" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://www.facebook.com/share/1J6WTLpA1x/" target="_blank" aria-label="Facebook" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@is2.art" target="_blank" aria-label="TikTok" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.77 0 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.33 6.33 0 0 0-.79-.05 6.34 6.34 0 0 0 0 12.68 6.34 6.34 0 0 0 6.34-6.34V8.82a8.13 8.13 0 0 0 4.77 1.52V6.9a4.85 4.85 0 0 1-1.01-.21z"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/in/islamhamidi" target="_blank" aria-label="LinkedIn" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+        <a href="https://x.com/is2_art" target="_blank" aria-label="X" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+        </a>
+        <a href="https://snapchat.com/t/rCR6V2eZ" target="_blank" aria-label="Snapchat" class="social-icon">
+          <svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M12.206 1c-2.114 0-4.217.978-5.489 2.694C5.989 5.008 5.7 6.453 5.784 7.74l-.007.004c-.243.042-.49.064-.742.064-.456 0-.893-.09-1.293-.25-.11-.044-.218-.065-.316-.065-.22 0-.393.1-.48.262-.093.173-.073.384.053.558.309.424.907.826 1.757 1.191.048.02.098.04.15.058-.14.323-.33.616-.558.868-.474.524-1.025.9-1.62 1.117-.218.08-.348.218-.348.379 0 .254.29.491.797.639.11.032.226.063.347.09.14.033.277.07.403.118.317.12.506.284.506.448 0 .065-.022.125-.065.18-.24.308-.547.5-.976.608-.21.053-.315.158-.315.314 0 .19.175.375.525.554.994.507 2.218.784 3.477.784.197 0 .389-.008.574-.024.435.348.955.528 1.495.528.375 0 .75-.09 1.094-.267.34.177.714.267 1.089.267.54 0 1.06-.18 1.495-.528.185.016.377.024.574.024 1.258 0 2.482-.277 3.477-.784.35-.179.525-.364.525-.554 0-.156-.105-.261-.315-.314-.43-.108-.736-.3-.976-.608-.043-.055-.065-.115-.065-.18 0-.164.189-.328.506-.448.126-.048.263-.085.403-.118.121-.027.237-.058.347-.09.508-.148.797-.385.797-.639 0-.161-.13-.3-.348-.379-.595-.217-1.146-.593-1.62-1.117-.228-.252-.418-.545-.558-.868.052-.018.102-.038.15-.058.85-.365 1.448-.767 1.757-1.191.126-.174.146-.385.053-.558-.087-.162-.26-.262-.48-.262-.098 0-.206.021-.316.065-.4.16-.837.25-1.293.25-.252 0-.499-.022-.742-.064l-.007-.004c.084-1.287-.205-2.732-.933-3.046C16.423 1.978 14.32 1 12.206 1z"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5 class="t" data-en="Navigation" data-ar="روابط سريعة">Navigation</h5>
+      <ul>
+        <li><a href="#home"      class="t" data-en="Home"     data-ar="الرئيسية">Home</a></li>
+        <li><a href="#about"     class="t" data-en="About"    data-ar="من أنا">About</a></li>
+        <li><a href="#services"  class="t" data-en="Services" data-ar="خدماتي">Services</a></li>
+        <li><a href="#portfolio" class="t" data-en="Work"     data-ar="أعمالي">Work</a></li>
+        <li><a href="#contact"   class="t" data-en="Contact"  data-ar="تواصل">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5 class="t" data-en="Specialties" data-ar="التخصصات">Specialties</h5>
+      <ul>
+        <li class="t" data-en="Brand Identity" data-ar="الهوية البصرية">Brand Identity</li>
+        <li>AI Creative Design</li>
+        <li class="t" data-en="Event Branding" data-ar="برندينج الفعاليات">Event Branding</li>
+        <li class="t" data-en="Environmental Design" data-ar="التصميم البيئي">Environmental Design</li>
+        <li class="t" data-en="Presentations" data-ar="العروض التقديمية">Presentations</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-copy">
+    <p>© 2026 Islam Hamidi — <span class="t" data-en="All rights reserved." data-ar="جميع الحقوق محفوظة.">All rights reserved.</span></p>
+  </div>
+</footer>
+
+<button id="back-to-top" aria-label="Back to top">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
