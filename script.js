@@ -281,6 +281,118 @@ document.getElementById('send-email').addEventListener('click', () => {
   window.open(`mailto:islamalhmidi@gmail.com?subject=${subject}&body=${body}`, '_self');
 });
 
+// ===== INFOGRAPHICS CAROUSEL =====
+const igImages = [
+  'assets/infographic/Asset 4.jpg',
+  'assets/infographic/Asset 5.jpg',
+  'assets/infographic/Asset 6.jpg',
+  'assets/infographic/Asset 7.jpg',
+  'assets/infographic/Asset 8.jpg'
+];
+const igSlides = document.querySelectorAll('.ig-slide');
+const igTotal = igSlides.length;
+let igCurrent = 0;
+
+function getIgState(idx) {
+  const diff = (idx - igCurrent + igTotal) % igTotal;
+  if (diff === 0) return 'active';
+  if (diff === 1) return 'next';
+  if (diff === 2) return 'far-next';
+  if (diff === igTotal - 1) return 'prev';
+  if (diff === igTotal - 2) return 'far-prev';
+  return 'hidden';
+}
+
+function updateIgCarousel() {
+  igSlides.forEach((s, i) => { s.dataset.state = getIgState(i); });
+  document.getElementById('ig-curr-num').textContent = String(igCurrent + 1).padStart(2, '0');
+  document.querySelectorAll('.ig-dot').forEach((d, i) => d.classList.toggle('active', i === igCurrent));
+}
+
+function igGoTo(n) { igCurrent = (n + igTotal) % igTotal; updateIgCarousel(); }
+
+document.getElementById('ig-prev').addEventListener('click', () => igGoTo(igCurrent - 1));
+document.getElementById('ig-next').addEventListener('click', () => igGoTo(igCurrent + 1));
+
+igSlides.forEach((slide, i) => {
+  slide.addEventListener('click', () => {
+    if (slide.dataset.state === 'active') {
+      openLightbox(igImages, i);
+    } else {
+      igGoTo(i);
+    }
+  });
+});
+
+// Drag / swipe
+const igStage = document.getElementById('ig-stage');
+let igDragX = 0, igDragging = false;
+igStage.addEventListener('mousedown', e => { igDragX = e.clientX; igDragging = true; igStage.classList.add('grabbing'); });
+window.addEventListener('mouseup', e => {
+  if (!igDragging) return;
+  igDragging = false; igStage.classList.remove('grabbing');
+  const dx = e.clientX - igDragX;
+  if (Math.abs(dx) > 50) igGoTo(igCurrent + (dx < 0 ? 1 : -1));
+});
+igStage.addEventListener('touchstart', e => { igDragX = e.touches[0].clientX; }, { passive: true });
+igStage.addEventListener('touchend', e => {
+  const dx = e.changedTouches[0].clientX - igDragX;
+  if (Math.abs(dx) > 40) igGoTo(igCurrent + (dx < 0 ? 1 : -1));
+}, { passive: true });
+
+// Dots
+const igDotsWrap = document.getElementById('ig-dots');
+igSlides.forEach((_, i) => {
+  const d = document.createElement('div');
+  d.className = 'ig-dot';
+  d.addEventListener('click', () => igGoTo(i));
+  igDotsWrap.appendChild(d);
+});
+
+updateIgCarousel();
+
+// Auto-advance
+let igAutoTimer = setInterval(() => igGoTo(igCurrent + 1), 4500);
+igStage.addEventListener('mouseenter', () => clearInterval(igAutoTimer));
+igStage.addEventListener('mouseleave', () => { igAutoTimer = setInterval(() => igGoTo(igCurrent + 1), 4500); });
+
+// ===== LIGHTBOX =====
+const lbOverlay = document.getElementById('lb-overlay');
+const lbImg = document.getElementById('lb-img');
+const lbCount = document.getElementById('lb-count');
+let lbImages = [], lbIdx = 0;
+
+function openLightbox(images, idx) {
+  lbImages = images; lbIdx = idx;
+  lbImg.src = images[idx];
+  lbCount.textContent = images.length > 1 ? `${idx + 1} / ${images.length}` : '';
+  lbOverlay.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  document.querySelectorAll('.lb-nav').forEach(b => { b.style.display = images.length > 1 ? '' : 'none'; });
+}
+
+function closeLightbox() { lbOverlay.classList.remove('open'); document.body.style.overflow = ''; }
+
+function lbNavigate(dir) {
+  lbIdx = (lbIdx + dir + lbImages.length) % lbImages.length;
+  lbImg.style.opacity = '0';
+  setTimeout(() => { lbImg.src = lbImages[lbIdx]; lbImg.style.opacity = '1'; lbCount.textContent = `${lbIdx + 1} / ${lbImages.length}`; }, 150);
+}
+
+document.getElementById('lb-close').addEventListener('click', closeLightbox);
+document.getElementById('lb-prev').addEventListener('click', () => lbNavigate(-1));
+document.getElementById('lb-next').addEventListener('click', () => lbNavigate(1));
+lbOverlay.addEventListener('click', e => { if (e.target === lbOverlay) closeLightbox(); });
+document.addEventListener('keydown', e => {
+  if (!lbOverlay.classList.contains('open')) return;
+  if (e.key === 'Escape') closeLightbox();
+  if (e.key === 'ArrowLeft') lbNavigate(-1);
+  if (e.key === 'ArrowRight') lbNavigate(1);
+});
+
+// Logofolio lightbox
+document.getElementById('lf-open').addEventListener('click', () => openLightbox(['assets/Logofolio/Asset 9.jpg'], 0));
+
 // ===== SMOOTH ANCHOR SCROLL =====
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener('click', e => {
